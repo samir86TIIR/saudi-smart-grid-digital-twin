@@ -112,6 +112,8 @@ services:
     depends_on:
       kafka:
         condition: service_healthy
+      data-simulator:
+        condition: service_started
       flink-jobmanager:
         condition: service_healthy
       flink-taskmanager:
