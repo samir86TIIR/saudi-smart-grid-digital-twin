@@ -128,7 +128,6 @@ services:
         flink run -d -m flink-jobmanager:8081 \
           --python /opt/flink/usrlib/streaming/flink_job.py \
           --pyFiles /opt/flink/usrlib/streaming \
-          -- \
           --bootstrap-servers kafka:29092 \
           --input-topic smartmeter.telemetry \
           --alerts-topic smartmeter.alerts \
