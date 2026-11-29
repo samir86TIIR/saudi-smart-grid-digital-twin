@@ -11,6 +11,8 @@ htmlcov/
 .terraform.lock.hcl
 *.log
 .env
+.venv/
+venv/
 *.agent.md
 node_modules/
 frontend/dist/
