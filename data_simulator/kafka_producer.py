@@ -71,7 +71,6 @@ class OptimizedKafkaProducer:
                 acks="all" if self.enable_idempotence else 1,
                 retries=5,
                 max_in_flight_requests_per_connection=1 if self.enable_idempotence else 5,
-                buffer_memory=67108864,  # 64 MB buffer memory
             )
             logger.info(
                 "Connected to Kafka broker at %s [topic=%s, compression=%s, batch_size=%d bytes, linger=%d ms]",
